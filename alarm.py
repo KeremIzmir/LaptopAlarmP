@@ -427,6 +427,7 @@ def pin_belirle():
 def main():
     print("=" * 52)
     print("     LAPTOP ANTI-THEFT ALARM / LAPTOP HIRSIZ ALARMI")
+    print("       🔗 github.com/KeremIzmir/LaptopAlarmP")
     print("=" * 52)
     print("🔊 Make sure system volume is ON. / Sistem sesinin AÇIK olduğundan emin ol.")
 

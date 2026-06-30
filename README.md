@@ -1,13 +1,14 @@
 # 🚨 Laptop Anti-Theft Alarm / Laptop Hırsız Alarmı
 
-**EN:** A small Python tool that turns your laptop into a theft alarm. You set a
-PIN and "arm" it; if someone unplugs the charger, closes the lid, or moves in
-front of the camera, a loud siren goes off. The only way to silence it is the
-correct PIN.
+**EN:** A system that sounds a loud alarm if your laptop is snatched or tampered
+with while you're away. You set a PIN and "arm" it; if someone unplugs the
+charger, closes the lid, or moves in front of the camera, a loud siren goes off
+and can only be silenced with the correct PIN.
 
-**TR:** Dizüstünü hırsız alarmına çeviren küçük bir Python aracı. Bir PIN
-belirleyip "kurarsın"; biri şarjı çeker, kapağı kapatır ya da kameranın önünde
-hareket ederse yüksek sesli bir siren çalar. Susturmanın tek yolu doğru PIN'dir.
+**TR:** Laptopunuz kapkaça uğradığında ya da siz yokken kurcalandığında yüksek
+sesli alarm çalan bir sistem. Bir PIN belirleyip "kurarsın"; biri şarjı çeker,
+kapağı kapatır ya da kameranın önünde hareket ederse yüksek sesli bir siren çalar
+ve yalnızca doğru PIN ile susar.
 
 > License: **MIT** · Platforms: **Windows / macOS / Linux** (best on Windows)
 
@@ -129,25 +130,12 @@ buna güvenme.
 
 - `keep_awake.py` — keep the machine awake with the lid closed (standalone). /
   Kapak kapalıyken makineyi uyanık tutar (bağımsız araç).
-- `lid_test.py` — does "Do nothing" actually keep this machine awake? /
-  "Hiçbir şey yapma" bu makineyi gerçekten uyanık tutuyor mu?
-- `camera_lid_test.py` — does the camera go dark when the lid closes? /
-  Kapak kapanınca kamera kararıyor mu?
+- `lid_test.py` — Tests whether "Do nothing" keeps the machine awake with the lid
+  closed. / "Hiçbir şey yapma" ayarının makineyi kapak kapalıyken uyanık tuttuğunu
+  test eder.
+- `camera_lid_test.py` — Tests whether the camera goes dark when the lid closes. /
+  Kapak kapanınca kameranın karardığını test eder.
 - `archive/` — earlier versions / eski sürümler.
-
----
-
-## 🗺️ Roadmap / Yol haritası
-
-- 📸 Save an **intruder photo** (timestamped) when the alarm fires. /
-  Alarm anında **davetsiz misafir fotoğrafı** (zaman damgalı) kaydet.
-- 📲 **Telegram** notification with the photo to your phone. /
-  Fotoğrafla birlikte telefona **Telegram** bildirimi.
-- 🙂 **Face recognition** (owner allowlist) so it doesn't alarm for you. /
-  **Yüz tanıma** (sahip beyaz listesi) — sana ötmesin.
-- 🔒 **Lock the workstation** on alarm. / Alarmda **ekranı kilitle**.
-- 🪟 Simple **GUI** (Arm/Stop buttons, detector lights, PIN box). /
-  Basit **GUI** (Kur/Durdur, dedektör ışıkları, PIN kutusu).
 
 ---
 

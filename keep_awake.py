@@ -158,6 +158,7 @@ def main():
     sistem = platform.system()
     print("=" * 54)
     print("     KEEP AWAKE / UYANIK TUT — stays on with lid closed")
+    print("       🔗 github.com/KeremIzmir/LaptopAlarmP")
     print("=" * 54)
 
     tutamac = uyku_engelle_baslat(sistem)
