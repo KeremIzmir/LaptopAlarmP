@@ -1,0 +1,8 @@
+opencv-python>=4.5
+psutil>=5.9
+
+# Optional / Opsiyonel:
+#   Accelerometer detector on Windows / Windows'ta ivmeölçer dedektörü için.
+#   Only needed if you set IVME_KULLAN=True in alarm.py and your device has a sensor.
+#   Sadece alarm.py'de IVME_KULLAN=True yaparsan ve cihazında sensör varsa gerekir.
+# winsdk

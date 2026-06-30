@@ -1,0 +1,4 @@
+# Normalize line endings / Satır sonlarını normalleştir
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
