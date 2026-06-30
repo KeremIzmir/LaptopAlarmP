@@ -2,13 +2,14 @@
 __pycache__/
 *.pyc
 
-# Üretilen ses dosyası (kod ilk çalıştırmada otomatik oluşturur)
+# Generated siren (created on first run) / Üretilen ses dosyası
 siren.wav
 
-# Test / çalışma çıktıları
+# Test / run outputs / Test çıktıları
+camera_log.txt
 kamera_log.txt
 
-# Pipeline (CLAUDE.md) çıktıları
+# Pipeline (CLAUDE.md) outputs / çıktıları
 logs/
 pipeline_state.json
 pipeline_raporu.json
